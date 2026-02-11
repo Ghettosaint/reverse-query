@@ -1,0 +1,7 @@
+streamlit>=1.31.0
+google-genai>=0.2.0
+pandas>=2.0.0
+
+# Optional but recommended for production:
+# watchdog>=2.1.0  # For better file watching
+# altair>=4.0.0    # For better charts
